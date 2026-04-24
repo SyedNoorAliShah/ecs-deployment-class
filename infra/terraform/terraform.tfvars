@@ -1,4 +1,4 @@
-aws_region          = "us-east-1"
+aws_region          = "eu-east-1"
 project_name        = "ecs-commerce-demo"
 db_password         = "ChangeMe123!"
 image_tag           = "v1"
